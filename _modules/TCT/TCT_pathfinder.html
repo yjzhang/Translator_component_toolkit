@@ -130,7 +130,7 @@
                     <span class="c1">#],</span>
                     <span class="s2">"constraints"</span><span class="p">:</span> <span class="p">[</span>
                         <span class="p">{</span>
-                            <span class="s2">"intermediate_categories"</span><span class="p">:</span> <span class="n">constraints_intermediate_category</span>
+                            <span class="s1">'required_intermediate_categories'</span><span class="p">:</span> <span class="n">constraints_intermediate_category</span>
                         <span class="p">}</span>
                 <span class="p">]</span>
                 <span class="p">}</span>
@@ -415,8 +415,6 @@
 <a class="viewcode-back" href="../../pathfinder.html#TCT.TCT.query_aragorn_pathfinder">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">query_aragorn_pathfinder</span><span class="p">(</span><span class="n">node1_id</span><span class="p">:</span><span class="nb">str</span><span class="p">,</span> <span class="n">node1_category</span><span class="p">:</span><span class="nb">str</span><span class="p">,</span> <span class="n">node2_id</span><span class="p">:</span><span class="nb">str</span><span class="p">,</span> <span class="n">node2_category</span><span class="p">:</span><span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
-<span class="sd">    WARNING: this currently does not work because of the TRAPI 2.0 API.</span>
-
 <span class="sd">    This queries the ARAGORN Pathfinder API.</span>
 
 <span class="sd">    Params</span>
@@ -440,8 +438,6 @@
 <a class="viewcode-back" href="../../pathfinder.html#TCT.TCT.query_aragorn_pathfinder_with_constraints">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">query_aragorn_pathfinder_with_constraints</span><span class="p">(</span><span class="n">node1_id</span><span class="p">:</span><span class="nb">str</span><span class="p">,</span> <span class="n">node1_category</span><span class="p">:</span><span class="nb">str</span><span class="p">,</span> <span class="n">node2_id</span><span class="p">:</span><span class="nb">str</span><span class="p">,</span> <span class="n">node2_category</span><span class="p">:</span><span class="nb">str</span><span class="p">,</span> <span class="n">constraints</span><span class="p">:</span><span class="nb">list</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">"""</span>
-<span class="sd">    WARNING: this currently does not work because of the TRAPI 2.0 API.</span>
-
 <span class="sd">    This queries the ARAGORN Pathfinder API with a list of constraints.</span>
 
 <span class="sd">    Params</span>
